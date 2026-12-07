@@ -1,0 +1,11 @@
+services:
+  app:
+    image: docker.io/louismanson/stargate@sha256:f236bc2d67d698f1a75cb05060fc393500c36b20013ab4bce06ad535a906408a
+    ports:
+      - "0"
+    volumes:
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
